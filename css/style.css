@@ -551,3 +551,64 @@ section {
   );
   pointer-events: none;
 }
+
+/* === Experience === */
+.exp-list {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.exp-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--accent-cyan);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.exp-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.exp-head h3 {
+  font-size: 1.1rem;
+}
+
+.exp-org {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.exp-date {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--accent-green);
+}
+
+.exp-item ul {
+  padding-left: 1.2rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+}
+
+.exp-item li {
+  margin-bottom: 0.35rem;
+}
+
+.exp-edu {
+  margin-top: 1.5rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.exp-edu p {
+  margin-bottom: 0.4rem;
+}
+
+.exp-edu strong {
+  color: var(--text-primary);
+}
